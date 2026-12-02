@@ -1,0 +1,14 @@
+streamlit>=1.37
+pandas
+numpy
+scikit-learn==1.8.0
+joblib
+shap
+plotly
+reportlab
+Pillow
+streamlit-drawable-canvas==0.9.3
+supabase>=2.4
+openpyxl
+requests
+matplotlib
